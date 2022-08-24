@@ -1,5 +1,5 @@
-- [Home](Home)
+- [Home]()
 - [Usage]()
 - [Installation]()
-- [API](Core Library API)
-  - [Core Library](Core Library API)
+- [API]()
+  - [Core Library]()
