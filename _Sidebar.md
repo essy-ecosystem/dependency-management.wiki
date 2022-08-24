@@ -3,3 +3,6 @@
 - [Installation]()
 - [API]()
   - [Core Library]()
+  - [Composition Library]()
+  - [Injection Library]()
+  - [Modularity Library]()
