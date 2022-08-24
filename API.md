@@ -1,4 +1,4 @@
-# Core Library References
+# Core Library API
 
 <table>
 <tbody>
