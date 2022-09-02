@@ -437,89 +437,8 @@ Throws an exception if the object is null.
 
 <table>
 <tbody>
-<tr>
-<td><a href="#component">Component</a></td>
-<td><a href="#icomponent">IComponent</a></td>
-</tr>
-<tr>
-<td><a href="#composite">Composite</a></td>
-<td><a href="#icomposite">IComposite</a></td>
-</tr>
-<tr>
-<td><a href="#ireadonlycomposite">IReadOnlyComposite</a></td>
-</tr>
 </tbody>
 </table>
-
-
-## Component
-
-This is a object that is stored in the <a href="#dependencymanagement.composition.composites.icomposite">DependencyManagement.Composition.Composites.IComposite</a>. Also, this object is disposable (asynchronously too). His lifetime is managed by the <a href="#dependencymanagement.composition.composites.icomposite">DependencyManagement.Composition.Composites.IComposite</a>.
-
-
-## IComponent
-
-This is a object that is stored in the <a href="#dependencymanagement.composition.composites.icomposite">DependencyManagement.Composition.Composites.IComposite</a>. Also, this object is disposable (asynchronously too). His lifetime is managed by the <a href="#dependencymanagement.composition.composites.icomposite">DependencyManagement.Composition.Composites.IComposite</a>.
-
-
-## Composite
-
- The <a href="#composite">Composite</a> is thread-safe.
-
-
-## IComposite
-
- Also can be used for add, and remove <a href="#dependencymanagement.composition.components.icomponent">DependencyManagement.Composition.Components.IComponent</a>.
-
-#### Remarks
-
-
-
-### Add\`\`1(component)
-
-Add <a href="#dependencymanagement.composition.components.icomponent">DependencyManagement.Composition.Components.IComponent</a> to <a href="#icomposite">IComposite</a>.
-
-| Name | Description |
-| ---- | ----------- |
-| component | *\`\`0*<br><a href="#dependencymanagement.composition.components.icomponent">DependencyManagement.Composition.Components.IComponent</a> to add. |
-
-#### Type Parameters
-
-- T - Type of <a href="#dependencymanagement.composition.components.icomponent">DependencyManagement.Composition.Components.IComponent</a>.
-
-### Clear\`\`1
-
-Clear all  from this <a href="#icomposite">IComposite</a>, or his father with T type.
-
-#### Type Parameters
-
-- T - Type of <a href="#dependencymanagement.composition.components.icomponent">DependencyManagement.Composition.Components.IComponent</a>.
-
-### Remove\`\`1(component)
-
-Remove first component from this <a href="#icomposite">IComposite</a>, or his father.
-
-| Name | Description |
-| ---- | ----------- |
-| component | *\`\`0*<br><a href="#dependencymanagement.composition.components.icomponent">DependencyManagement.Composition.Components.IComponent</a> to remove. |
-
-#### Type Parameters
-
-- T - Type of component.
-
-#### Returns
-
-True if component was contains, and removed, false otherwise.
-
-
-## IReadOnlyComposite
-
-This is a IoC container that can be used to resolve <a href="#dependencymanagement.composition.components.icomponent">DependencyManagement.Composition.Components.IComponent</a>.
-
-#### Remarks
-
-When <a href="#dependencymanagement.composition.components.icomponent">DependencyManagement.Composition.Components.IComponent</a> is added to <a href="#icomposite">IComposite</a>, composite is started controlled his lifetime. When <a href="#dependencymanagement.composition.components.icomponent">DependencyManagement.Composition.Components.IComponent</a> is removed from <a href="#icomposite">IComposite</a>, composite is too controlled his lifetime. When <a href="#icomposite">IComposite</a> is disposed, all components are disposed too, if this <a href="#icomposite">IComposite</a> father is not contains they.
-
 
 # Injection Library API
 
